@@ -14,7 +14,7 @@
   <a href="https://github.com/al222410908-ctrl">
     <img src="https://img.shields.io/badge/GitHub-al222410908--ctrl-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="mailto:al222410908@gmail.com">
+  <a href="mailto:tu-email@ejemplo.com">
     <img src="https://img.shields.io/badge/Email-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 
